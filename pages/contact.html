@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>联系我们 - 健康服务伙伴</title>
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="logo" href="../index.html">健康服务伙伴</a>
+            <nav class="site-nav" id="siteNav">
+                <a href="../index.html">首页</a>
+                <a href="about.html">关于我们</a>
+                <a href="services.html">服务</a>
+                <a class="active" href="contact.html">联系我们</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="切换菜单" aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 28px 0;">
+        <h1>联系我们</h1>
+        <p>填写下方信息，获取顾问支持与定制方案：</p>
+        <form id="contactForm" class="card" style="max-width: 640px;">
+            <div style="display:grid; gap:12px;">
+                <label>姓名
+                    <input type="text" name="name" placeholder="请输入姓名" style="width:100%; padding:10px; border:1px solid var(--border); border-radius:8px;" />
+                </label>
+                <label>邮箱
+                    <input type="email" name="email" placeholder="name@example.com" style="width:100%; padding:10px; border:1px solid var(--border); border-radius:8px;" />
+                </label>
+                <label>需求描述
+                    <textarea name="message" rows="5" placeholder="请简要描述你的需求" style="width:100%; padding:10px; border:1px solid var(--border); border-radius:8px;"></textarea>
+                </label>
+                <button class="btn btn-primary" type="submit">提交</button>
+                <p id="formTip" style="margin:0; color: var(--muted);"></p>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container copyright">
+            <small>© <span id="year"></span> 健康服务伙伴.</small>
+        </div>
+    </footer>
+    <script type="module">
+        import { validateContactForm } from '../js/main.js';
+        const form = document.getElementById('contactForm');
+        const tip = document.getElementById('formTip');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (validateContactForm(form)) {
+                tip.textContent = '提交成功！我们将尽快与您联系。';
+                tip.style.color = '#16a34a';
+                form.reset();
+            } else {
+                tip.textContent = '请完整填写姓名、有效邮箱与至少6个字的需求。';
+                tip.style.color = '#b91c1c';
+            }
+        });
+    </script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
+
