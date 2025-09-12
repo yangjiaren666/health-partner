@@ -1,7 +1,7 @@
 /* 全站基础样式 */
 :root {
-    --primary: #22a6b3;
-    --primary-dark: #1b8c96;
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
     --text: #1f2937;
     --muted: #6b7280;
     --bg: #ffffff;
@@ -70,7 +70,7 @@ body {
 
 /* 横幅 */
 .hero {
-    background: linear-gradient(180deg, #ecfeff 0%, #fff 100%);
+    background: linear-gradient(180deg, #eef2ff 0%, #fff 100%);
     border-bottom: 1px solid var(--border);
 }
 .hero-inner {
@@ -98,7 +98,7 @@ body {
 }
 .btn-primary { background: var(--primary); color: #fff; }
 .btn-primary:hover { background: var(--primary-dark); }
-.btn-secondary { background: #e8f6f7; color: var(--primary); }
+.btn-secondary { background: #eef2ff; color: var(--primary); }
 
 .hero-illustration img {
     width: 100%;
@@ -121,15 +121,15 @@ body {
 
 /* CTA */
 .cta {
-    background: #0ea5a5;
+    background: #4f46e5;
     color: #fff;
 }
 .cta-inner {
     padding: 28px 0;
     text-align: center;
 }
-.cta .btn-primary { background: #fff; color: #0ea5a5; }
-.cta .btn-primary:hover { background: #f1f5f9; }
+.cta .btn-primary { background: #fff; color: #4f46e5; }
+.cta .btn-primary:hover { background: #eef2ff; }
 
 /* 页脚 */
 .site-footer { border-top: 1px solid var(--border); background: var(--bg); }
